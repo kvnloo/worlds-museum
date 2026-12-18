@@ -1,0 +1,384 @@
+[
+  {
+    "id": "tidelight",
+    "title": "Tidelight Archipelago",
+    "wing": "rotunda",
+    "slot": 0,
+    "archetype": "glass_case",
+    "miniatureType": "tidelightArchipelago",
+    "plaque": {
+      "subtitle": "A light between islands",
+      "category": "Rotunda",
+      "description": "Watch the lantern sweep across a chain of basalt islands."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": null
+    },
+    "status": "preview",
+    "featured": true
+  },
+  {
+    "id": "earth",
+    "title": "God's Eye View",
+    "wing": "worlds",
+    "slot": 0,
+    "archetype": "glass_case",
+    "miniatureType": "earth",
+    "plaque": {
+      "subtitle": "A moving atlas",
+      "category": "Geography",
+      "description": "Follow the scan of a satellite as it passes over the globe."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://maptheworld.ai/"
+    },
+    "status": "live",
+    "featured": false
+  },
+  {
+    "id": "aegean",
+    "title": "Thalassa",
+    "wing": "worlds",
+    "slot": 1,
+    "archetype": "glass_case",
+    "miniatureType": "aegean",
+    "plaque": {
+      "subtitle": "Terraces of the Aegean",
+      "category": "Geography",
+      "description": "Climb from the glittering sea to the blue domes above the harbor."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://kvnloo.github.io/director-demos/aegean/"
+    },
+    "status": "live",
+    "featured": false
+  },
+  {
+    "id": "city",
+    "title": "SmartCity Chicagoland",
+    "wing": "worlds",
+    "slot": 2,
+    "archetype": "glass_case",
+    "miniatureType": "city",
+    "plaque": {
+      "subtitle": "Lakefront after dark",
+      "category": "Geography",
+      "description": "Trace the transit lines between the towers and the water."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://kvnloo.github.io/smartcity/"
+    },
+    "status": "live",
+    "featured": false
+  },
+  {
+    "id": "parr",
+    "title": "Parr Residence / Architecture Universe",
+    "wing": "worlds",
+    "slot": 3,
+    "archetype": "glass_case",
+    "miniatureType": "parr",
+    "plaque": {
+      "subtitle": "A house in balance",
+      "category": "Architecture & Twins",
+      "description": "A cantilevered living room reaches over a turquoise pool."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://kvnloo.github.io/architecture_demo/"
+    },
+    "status": "live",
+    "featured": false
+  },
+  {
+    "id": "ace",
+    "title": "ACE Digital Twin",
+    "wing": "worlds",
+    "slot": 4,
+    "archetype": "glass_case",
+    "miniatureType": "ace",
+    "plaque": {
+      "subtitle": "Under the trusses",
+      "category": "Architecture & Twins",
+      "description": "Look down through the lighting rig onto the racquet courts."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://kvnloo.github.io/ace/"
+    },
+    "status": "live",
+    "featured": false
+  },
+  {
+    "id": "sky",
+    "title": "Solarpunk Vertical City",
+    "wing": "worlds",
+    "slot": 5,
+    "archetype": "glass_case",
+    "miniatureType": "sky",
+    "plaque": {
+      "subtitle": "Gardens in transit",
+      "category": "Architecture & Twins",
+      "description": "A sky tram threads the planted decks of a vertical neighborhood."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": null
+    },
+    "status": "preview",
+    "featured": false
+  },
+  {
+    "id": "nave",
+    "title": "The Flooded Nave",
+    "wing": "worlds",
+    "slot": 6,
+    "archetype": "glass_case",
+    "miniatureType": "nave",
+    "plaque": {
+      "subtitle": "Evensong",
+      "category": "Games",
+      "description": "A burning seal hangs between columns rising from still water."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://kvnloo.github.io/director-demos/evensong/"
+    },
+    "status": "live",
+    "featured": false
+  },
+  {
+    "id": "fps",
+    "title": "COD Zero-Asset FPS",
+    "wing": "worlds",
+    "slot": 7,
+    "archetype": "glass_case",
+    "miniatureType": "fps",
+    "plaque": {
+      "subtitle": "Courtyard study",
+      "category": "Games",
+      "description": "Explore an arena assembled entirely in code."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://kvnloo.github.io/cod/"
+    },
+    "status": "live",
+    "featured": false
+  },
+  {
+    "id": "steps",
+    "title": "Monument",
+    "wing": "worlds",
+    "slot": 8,
+    "archetype": "glass_case",
+    "miniatureType": "steps",
+    "plaque": {
+      "subtitle": "The missing landing",
+      "category": "Games",
+      "description": "Follow a pastel staircase until perspective breaks its promise."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://kvnloo.github.io/monument/"
+    },
+    "status": "live",
+    "featured": false
+  },
+  {
+    "id": "blocks",
+    "title": "Rail Blocks",
+    "wing": "worlds",
+    "slot": 9,
+    "archetype": "glass_case",
+    "miniatureType": "blocks",
+    "plaque": {
+      "subtitle": "A circuit in wood",
+      "category": "Games",
+      "description": "Follow a tiny train over a ring of magnetic wooden blocks."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://kvnloo.github.io/rail-blocks/"
+    },
+    "status": "live",
+    "featured": false
+  },
+  {
+    "id": "rail",
+    "title": "North Star Railworks",
+    "wing": "worlds",
+    "slot": 10,
+    "archetype": "glass_case",
+    "miniatureType": "rail",
+    "plaque": {
+      "subtitle": "On the turntable",
+      "category": "Craft & Wonders",
+      "description": "See the wheels and running gear of a brass-trimmed steam engine."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://kvnloo.github.io/north-star-railworks/"
+    },
+    "status": "live",
+    "featured": false
+  },
+  {
+    "id": "zen",
+    "title": "Chinese Dreamcore Courtyard",
+    "wing": "worlds",
+    "slot": 11,
+    "archetype": "glass_case",
+    "miniatureType": "zen",
+    "plaque": {
+      "subtitle": "A floating retreat",
+      "category": "Craft & Wonders",
+      "description": "A scholar tree leans across the upturned eaves of a garden pavilion."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": null
+    },
+    "status": "preview",
+    "featured": false
+  },
+  {
+    "id": "pie",
+    "title": "World Wonders Pie",
+    "wing": "worlds",
+    "slot": 12,
+    "archetype": "glass_case",
+    "miniatureType": "pie",
+    "plaque": {
+      "subtitle": "Slices of terrain",
+      "category": "Craft & Wonders",
+      "description": "Travel from Fuji to the pyramids and canyon country in a single turn."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": null
+    },
+    "status": "preview",
+    "featured": false
+  },
+  {
+    "id": "quad",
+    "title": "4 Orbiting Dioramas",
+    "wing": "worlds",
+    "slot": 13,
+    "archetype": "glass_case",
+    "miniatureType": "quad",
+    "plaque": {
+      "subtitle": "Four small seasons",
+      "category": "Craft & Wonders",
+      "description": "A fox at a piano, a beacon, a stone garden and a ginkgo drift together."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": null
+    },
+    "status": "preview",
+    "featured": false
+  },
+  {
+    "id": "keys",
+    "title": "Keyboard Workshop Booth",
+    "wing": "inventions",
+    "slot": 0,
+    "archetype": "expo_booth",
+    "miniatureType": "keys",
+    "plaque": {
+      "subtitle": "The maker’s bench",
+      "category": "Inventions",
+      "description": "Inspect the switch tray, braided coil and individual key profiles."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://kvnloo.github.io/keyconf.gen/"
+    },
+    "status": "live",
+    "featured": false
+  },
+  {
+    "id": "kitchen",
+    "title": "Cutaway Kitchen & Illuminated Cookbook Room",
+    "wing": "inventions",
+    "slot": 1,
+    "archetype": "expo_booth",
+    "miniatureType": "kitchen",
+    "plaque": {
+      "subtitle": "The recipe library",
+      "category": "Inventions",
+      "description": "Step between walnut shelves and the marble coffee island."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://kvnloo.github.io/appliance-twins-site/"
+    },
+    "status": "live",
+    "featured": false
+  },
+  {
+    "id": "duck",
+    "title": "Quackles Collector Cabinet",
+    "wing": "inventions",
+    "slot": 2,
+    "archetype": "expo_booth",
+    "miniatureType": "duck",
+    "plaque": {
+      "subtitle": "Cabinet of curiosities",
+      "category": "Inventions",
+      "description": "A tiny duck takes the place of honor in a gilded cabinet."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://kvnloo.github.io/quackles/"
+    },
+    "status": "live",
+    "featured": false
+  },
+  {
+    "id": "ice",
+    "title": "Ice Orb & Orbitals Kinetic Sculpture",
+    "wing": "inventions",
+    "slot": 3,
+    "archetype": "expo_booth",
+    "miniatureType": "ice",
+    "plaque": {
+      "subtitle": "Cold orbits",
+      "category": "Inventions",
+      "description": "Three bright trails slip around a suspended sphere of ice."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://kvnloo.github.io/ice-orb/demo/",
+      "secondaryUrl": "https://kvnloo.github.io/orbitals/"
+    },
+    "status": "live",
+    "featured": false
+  },
+  {
+    "id": "desk",
+    "title": "Aurum & Pokédex Instrument Desk",
+    "wing": "inventions",
+    "slot": 4,
+    "archetype": "expo_booth",
+    "miniatureType": "desk",
+    "plaque": {
+      "subtitle": "Instruments in glass",
+      "category": "Inventions",
+      "description": "Compare a luminous desk console with a pocket field instrument."
+    },
+    "target": {
+      "mode": "new_tab",
+      "url": "https://kvnloo.github.io/director-demos/ui-glass/",
+      "secondaryUrl": "https://kvnloo.github.io/pokedex-field-os/"
+    },
+    "status": "live",
+    "featured": false
+  }
+]
