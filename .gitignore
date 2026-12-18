@@ -1,2 +1,4 @@
 .dream-loop/
 .DS_Store
+assets/
+out/*_t*.png
