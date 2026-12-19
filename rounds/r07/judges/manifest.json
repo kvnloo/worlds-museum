@@ -1,0 +1,59 @@
+{
+  "inputs": {
+    "target": {
+      "path": "/Users/kvn/workspace/sandbox/repos/worlds-museum/rounds/r07/target_A.png",
+      "sha256": "8a9e7c5c78d6bf359d93d74343dc4014a0c5f81c6b0e83e7535f11e7f0641834"
+    },
+    "parent": {
+      "path": "/Users/kvn/workspace/sandbox/repos/worlds-museum/rounds/r04/A_rotunda_wide.jpg",
+      "sha256": "39fa6fb596c26dfd842cf78ffb5060699eaf0cea2ed5c7481c79fb14a954e4fb"
+    },
+    "candidate": {
+      "path": "/Users/kvn/workspace/sandbox/repos/worlds-museum/rounds/r05/A_rotunda_wide.jpg",
+      "sha256": "2a4fd82e391ae43f290ba3268869dc036a8243c6e74319493f35f3c02e1bde56"
+    },
+    "brief": {
+      "path": "/Users/kvn/workspace/sandbox/repos/worlds-museum/rounds/r07/BRIEF.md",
+      "sha256": "9c53683902b78744bc7578f50b731683293bab3d2cdcacf9ecd3e35ee370c652"
+    },
+    "preferences": {
+      "path": "/Users/kvn/workspace/sandbox/repos/worlds-museum/rounds/r07/prefs.md",
+      "sha256": "539b0aff6811b4cc81b063f8432a38e19582894efa4a06a575a9ace0bd8985c0"
+    }
+  },
+  "mapping": {
+    "trial-1": {
+      "A": "parent",
+      "B": "candidate"
+    },
+    "trial-2": {
+      "A": "candidate",
+      "B": "parent"
+    },
+    "null-1": {
+      "A": "parent",
+      "B": "parent"
+    },
+    "null-2": {
+      "A": "parent",
+      "B": "parent"
+    }
+  },
+  "runner": "hermes",
+  "requested_provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "review_verified": false,
+  "promotion": "not-authorized",
+  "trials": [
+    {
+      "trial": "trial-1",
+      "receipt": "trial-1/receipt.json",
+      "status": "failed"
+    }
+  ],
+  "verdicts": [],
+  "swapped_orders": 0,
+  "null_pair_result": null,
+  "scores": {},
+  "inputs_unchanged": true
+}
