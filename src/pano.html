@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Archive of Worlds v2</title>
+<style>html,body{margin:0;height:100%;background:#05060a;color:#e8d9b0;font:14px/1.4 ui-serif,Georgia,serif;overflow:hidden}
+canvas{display:block;width:100%;height:100%;cursor:grab}
+#hud{position:fixed;left:16px;top:12px;letter-spacing:.2em;text-transform:uppercase;font-size:12px;text-shadow:0 1px 6px #000}
+#nav{position:fixed;left:0;right:0;bottom:14px;text-align:center}
+#nav button{background:#0009;color:#e8d9b0;border:1px solid #b8923f;padding:7px 14px;margin:0 4px;cursor:pointer;font:inherit}
+#nav button.on{background:#b8923f;color:#111}</style>
+<div id=hud>The Archive of Worlds</div><div id=nav></div><canvas id=c></canvas>
+<script type=module>
+import * as T from '../vendor/three.module.min.js';
+const NODES=[['Rotunda — South','baked/pano_rot1.jpg'],['Rotunda — East','baked/pano_rot2.jpg'],['Rotunda — West','baked/pano_rot3.jpg']];
+const cv=document.getElementById('c'),r=new T.WebGLRenderer({canvas:cv,antialias:true});
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(75,1,.1,100);
+const geo=new T.SphereGeometry(50,64,32);geo.scale(-1,1,1);
+const mesh=new T.Mesh(geo,new T.MeshBasicMaterial());sc.add(mesh);
+const L=new T.TextureLoader();let lon=0,lat=0,drag=null;
+function load(i){const t=L.load(NODES[i][1]);t.colorSpace=T.SRGBColorSpace;mesh.material.map=t;mesh.material.needsUpdate=true;
+ document.querySelectorAll('#nav button').forEach((b,j)=>b.classList.toggle('on',i==j));document.getElementById('hud').textContent='The Archive of Worlds — '+NODES[i][0];}
+const nav=document.getElementById('nav');NODES.forEach((n,i)=>{const b=document.createElement('button');b.textContent=n[0];b.onclick=()=>load(i);nav.appendChild(b)});
+function size(){r.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()}addEventListener('resize',size);size();
+cv.onpointerdown=e=>{drag=[e.clientX,e.clientY,lon,lat];cv.setPointerCapture(e.pointerId)};
+cv.onpointermove=e=>{if(drag){lon=drag[2]-(e.clientX-drag[0])*.15;lat=Math.max(-85,Math.min(85,drag[3]+(e.clientY-drag[1])*.15))}};
+cv.onpointerup=()=>drag=null;
+cv.onwheel=e=>{cam.fov=Math.max(30,Math.min(90,cam.fov+e.deltaY*.04));cam.updateProjectionMatrix()};
+load(0);
+(function f(){requestAnimationFrame(f);if(!drag)lon+=.03;const p=T.MathUtils.degToRad(90-lat),t=T.MathUtils.degToRad(lon);
+ cam.lookAt(Math.sin(p)*Math.cos(t),Math.cos(p),Math.sin(p)*Math.sin(t));r.render(sc,cam)})();
+window.__ready=true;
+</script>
