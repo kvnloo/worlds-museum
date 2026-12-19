@@ -137,7 +137,7 @@ plaster = pbr("painted_plaster_wall", 1.0, tint=(0.07, 0.05, 0.035, 1))
 walnut = pbr("dark_wood", 1.0, tint=(1, 0.8, 0.65, 1))
 oak = pbr("brown_planks_03", 1.0, tint=(1, 0.85, 0.7, 1))
 tabletop = pbr("wood_table_001", 1.0, tint=(0.8, 0.55, 0.4, 1))
-leather_green = pbr("leather_red_02", 1.0, tint=(0.012, 0.07, 0.045, 1), rough_mul=0.9)
+leather_green = pbr("leather_red_02", 1.0, tint=(0.004, 0.022, 0.016, 1), rough_mul=1.15)
 leather_tan = pbr("leather_red_02", 1.0, tint=(0.8, 0.45, 0.2, 1))
 carpet = pbr("fabric_pattern_05", 1.2, tint=(0.1, 0.03, 0.025, 1))
 brass = flat("brass", (0.85, 0.6, 0.25, 1), 0.28, 1.0)
@@ -289,11 +289,11 @@ def arealight(loc, e, col, size, rot):
     a.data.energy = e; a.data.color = col; a.data.size = size; a.rotation_euler = rot
 arealight((DX - 0.82, DY + 0.28, DZ + 0.62), 40, (1, 0.6, 0.28), 0.25, (math.radians(180), 0, 0))
 arealight((0.2, 2.1, 2.35), 60, (1, 0.62, 0.3), 0.6, (0, 0, 0))
-arealight((0.3, 0.2, 2.6), 90, (1, 0.68, 0.4), 2.0, (math.radians(20), 0, 0))
+arealight((0.3, 0.2, 2.6), 45, (1, 0.68, 0.4), 2.0, (math.radians(20), 0, 0))
 arealight((2.9, 3.6, 2.4), 80, (0.5, 0.65, 1.0), 1.0, (math.radians(60), 0, math.radians(120)))
 vb = box("haze", (0, RD / 2, RH / 2), (RW - 0.1, RD - 0.1, RH - 0.1), flat("hz", (1, 1, 1, 1)), 0, 1)
 hm = vb.data.materials[0]; hm.node_tree.nodes.clear()
-vs = hm.node_tree.nodes.new("ShaderNodeVolumeScatter"); vs.inputs["Density"].default_value = 0.018; vs.inputs["Anisotropy"].default_value = 0.35
+vs = hm.node_tree.nodes.new("ShaderNodeVolumeScatter"); vs.inputs["Density"].default_value = 0.01; vs.inputs["Anisotropy"].default_value = 0.35
 vo = hm.node_tree.nodes.new("ShaderNodeOutputMaterial"); hm.node_tree.links.new(vs.outputs[0], vo.inputs["Volume"])
 # ---------------------------------------------------------------- camera
 cam_d = bpy.data.cameras.new("c"); cam = bpy.data.objects.new("c", cam_d); sc.collection.objects.link(cam); sc.camera = cam
