@@ -5,8 +5,14 @@ canvas{display:block;width:100%;height:100%;cursor:grab}
 #hud{position:fixed;left:16px;top:12px;letter-spacing:.2em;text-transform:uppercase;font-size:12px;text-shadow:0 1px 6px #000}
 #nav{position:fixed;left:0;right:0;bottom:14px;text-align:center}
 #nav button{background:#0009;color:#e8d9b0;border:1px solid #b8923f;padding:7px 14px;margin:0 4px;cursor:pointer;font:inherit}
-#nav button.on{background:#b8923f;color:#111}</style>
-<div id=hud>The Archive of Worlds</div><div id=nav></div><canvas id=c></canvas>
+#nav button.on{background:#b8923f;color:#111}
+#nav,.destinations{display:flex;justify-content:center;gap:6px;flex-wrap:wrap}
+#nav button,.destinations a{box-sizing:border-box;min-height:44px;margin:0}
+.destinations a{display:flex;align-items:center;padding:0 16px;background:#100d09de;color:inherit;text-decoration:none;border:1px solid #b8923f}
+.destinations a:hover,.destinations a:focus-visible{background:#48351a}
+@media(max-width:720px){#nav button{padding:0 6px;font-size:13px}.destinations{width:100%}#hud{right:16px}}
+</style>
+<div id=hud>The Archive of Worlds</div><nav id=nav aria-label="Archive"><div class=destinations><a href="../legacy-dec12.html">Walk the galleries</a><a href="../worlds/tidelight/">Play Tidelight</a></div></nav><canvas id=c></canvas>
 <script type=module>
 import * as T from '../vendor/three.module.min.js';
 const NODES=[['Rotunda — South','baked/pano_rot1.jpg'],['Rotunda — East','baked/pano_rot2.jpg'],['Rotunda — West','baked/pano_rot3.jpg']];

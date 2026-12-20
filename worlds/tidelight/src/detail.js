@@ -1,0 +1,15 @@
+// Procedural site dressing. Bake into the static world batch; no added draws per plank or railing.
+export function detail({T,zone,land,ball,pole,box,add,cream,red,iron,wood,amber,ice,hill,R,rock}){
+ const s=Math.sin,c=Math.cos,pi=Math.PI;
+ if(zone===1||zone===4){for(let j=0;j<32;j++){let a=j*pi/16;pole(land,iron,-13+1.89*c(a),14.94,-34+1.89*s(a),.044,1.08)}for(let h of [14.97,15.46])add(land,new T.TorusGeometry(1.89,.051,5,48),iron,-13,h,-34).rotation.x=pi/2;
+ for(let j=0;j<6;j++){let y=3.99+j*2,z=-31.87-j*.17;box(land,wood,-13,y-.43,z,.72,.11,.31);box(land,amber,-13,y,z,.23,.56,.08)}
+ for(let i=0;i<2;i++){let x=i?21:-13,z=i?-48:-34,r=i?12:9;for(let j=0;j<190;j++){let a=j*2.4,b=(.36+R()*.45)*r,h=R()**3*1.51;add(land,rock,[0x21492e,0x507828,0x9eae3a,0x396232][j%4],x+b*c(a),2.2-b/r*.9,z+.82*b*s(a),.43+R(),.36+h,.65)}
+ for(let j=0;j<26;j++){box(land,wood,x+3,.78,z+r*.66+j*.47,2.24,.14,.432);if(j%5===0)for(let k of [-1,1]){pole(land,iron,x+3+k,0,z+r*.66+j*.47,.11,3.1);ball(land,amber,x+3+k,1.62,z+r*.66+j*.47,.14,.14,.14)}}}}
+ if(zone===2){for(let i=0;i<84;i++){let x=(i%2?-1:1)*(3.6+R()*12),z=3-R()*32;let color=[0xff5442,0xffba32,0xf58496,0x9d52bc][i%4];for(let j=-3;j<=3;j++){let y=R()+.5;pole(land,color,x+.17*j,.28+y*.44,z,.09,y,.053).rotation.z=-j*.15;ball(land,color,x+.25*j,.25+y*.92,z,.13,.17,.12)}}}
+ if(zone===3){for(let i=0;i<48;i++){let a=i*pi/24;box(land,i%3?cream:amber,2.78*c(a),8+2.78*s(a),-26,.27,.61,.31).rotation.z=a-pi/2}for(let side of [-1,1]){for(let j=0;j<10;j++){box(land,cream,side*(7.8+j*1.08),8,-28.87,.045,9.41,.07);box(land,j%2?amber:ice,side*(7.8+j*1.08),8,-28.61,.83,.08,.04)}for(let j=0;j<9;j++)box(land,cream,side*12.62,3.36+j*1.16,-28.85,10.84,.03,.1);for(let j=0;j<5;j++)box(land,j%2?iron:cream,side*(3.49+j*.61),8,-26, .54,1.03,1.12)}}
+ if(zone===4){for(let side of [-1,1]){for(let z of [-8,-16]){let y=hill(z),x=side*6;for(let i=0;i<19;i++){box(land,i%2?0x9c5434:0xa46137,x,y+.08+i*.155,z,3.54,.142,4.01)}for(let i=-2;i<=2;i++)box(land,iron,x+i*.376,y+1.58,z+2.07,.055,1.02,.085);for(let h of [1.07,1.58,2.08,2.85])box(land,iron,x,y+h,z+2.07,2,.058,.078);for(let j=0;j<7;j++)pole(land,j%2?0xb54427:0xcd5c30,x,y+2.96+j*.262,z,3.56-j*.42,.29,3.05-j*.42)}
+ for(let j=0;j<6;j++)for(let i=0;i<9;i++){let z=-3.5*(j+i/9);box(land,wood,side*2.12,hill(z)+1.32-.29*s(pi*i/9),z,.043,.043,.43).rotation.x=.27*c(pi*i/9);if(i%2)ball(land,amber,side*2.12,hill(z)+1.2-.29*s(pi*i/9),z,.056,.092,.056)}
+ for(let i=0;i<100;i++){let x=side*(1.6+R()*1.93),z=-R()*24,y=hill(z)+.52;for(let j=0;j<5;j++)ball(land,[0xffb334,cream,red][i%3],x+.06*c(j*1.257),y,z+.06*s(j*1.257),.054,.04,.047);ball(land,amber,x,y+.037,z,.036,.042,.038)}}
+ for(let i=-9;i<=9;i++)box(land,wood,i*.264,hill(-24)+4.19,-24,.16,.21,5.4);
+ for(let i=0;i<19;i++){let x=(i-9)*.41;box(land,i%2?red:cream,x,hill(-19)+3.22+x*x*.059,-19,.32,.47,.037).rotation.z=x*.1}}
+}

@@ -13,9 +13,9 @@
     },
     "target": {
       "mode": "new_tab",
-      "url": null
+      "url": "./worlds/tidelight/"
     },
-    "status": "preview",
+    "status": "live",
     "featured": true
   },
   {

@@ -1,0 +1,15 @@
+export function create(THREE, opts = {}) {
+ const T=THREE,group=new T.Group(),craft=new T.Group(),ray=new T.Group(),station=new T.Group(),fine=new T.Group(),beam=new T.Group();group.add(craft,ray,station,fine,beam);
+ function add(p,g,c,x,y,z,a=1){let m=new T.Mesh(g,new T.MeshBasicMaterial({color:c,transparent:a<1,opacity:a,depthWrite:a===1,side:T.DoubleSide}));p.add(m);m.position.set(x,y,z);return m}
+ function oval(p,c,x,y,z,w,h,d){let a=add(p,new T.SphereGeometry(1,18,10),c,x,y,z);a.scale.set(w,h,d);return a}
+ const gold=0xffbc45,milk=0xffeeca,blue=0x88edff;
+ add(group,new T.CylinderGeometry(3.36,2.92,1.42,64),0x0695a6,0,-.71,0,.32);for(let i=0;i<3;i++)add(group,new T.TorusGeometry(3.36-i*.22,.016,6,80),blue,0,-.71*i,0).rotation.x=1.5708;
+ for(let [x,z,r] of [[-1,0,1.28],[1.6,-.75,.88],[1.9,1,.48]]){oval(group,0xe2af6f,x,0,z,r,.37*r,.79*r);oval(group,0x417e58,x,.13*r,z,r*.84,.33*r,.64*r);for(let i=0;i<4;i++){let a=x+r*.53*Math.cos(i*1.57),b=z+r*.43*Math.sin(i*1.57);add(fine,new T.CylinderGeometry(.024,.044,.52),0x79453c,a,.51*r,b);for(let j=0;j<5;j++){let q=j*1.257;oval(fine,0x91be56,a+.12*Math.cos(q),.51*r+.26,b+.12*Math.sin(q),.17,.044,.062).rotation.y=-q}}}
+ for(let i=0;i<6;i++)add(group,new T.CylinderGeometry(.29-.021*i,.311-.021*i,.235,18),i%2?milk:0xe04a36,-1,.64+.23*i,0);add(group,new T.CylinderGeometry(.33,.33,.08),0x193152,-1,1.92,0);oval(group,gold,-1,2.1,0,.19,.19,.19);add(group,new T.ConeGeometry(.33,.28),0xb33c36,-1,2.36,0);beam.position.set(-1,2.1,0);add(beam,new T.ConeGeometry(.41,2.9,22),milk,1.45,0,0,.17).rotation.z=Math.PI/2;
+ oval(craft,gold,0,0,0,.13,.104,.47);oval(craft,milk,0,0,0,.69,.045,.123);oval(craft,0x163956,0,.07,-.09,.087,.092,.156);for(let s of [-1,1]){oval(craft,blue,s*.19,0,.22,.04,.04,.23);oval(ray,0x183c76,s*.26,0,0,.43,.048,.22).rotation.z=s*.24;for(let j=1;j<5;j++)oval(ray,blue,s*j*.1,.064*j*.47,0,.026,.026,.026);add(station,new T.BoxGeometry(.74,.034,.45),0x436bac,s*.79,0,0);for(let j=0;j<5;j++)add(station,new T.BoxGeometry(.014,.04,.45),milk,s*(.45+j*.17),0,0)}oval(ray,0x15204e,0,0,0,.24,.09,.39);oval(ray,0x15204e,0,0,.51,.023,.023,.56);
+ add(station,new T.TorusGeometry(.37,.065,10,36),milk,0,0,0).rotation.x=1.57;oval(station,gold,0,0,0,.22,.17,.2);station.position.set(.93,2.85,-.51);station.rotation.x=.46;
+ let lod=0,elapsed=0;function update(dt,t){elapsed=t??elapsed+dt;let a=elapsed*.54;craft.position.set(2.43*Math.cos(a),1+.18*Math.sin(2*a),2.43*Math.sin(a));craft.rotation.y=Math.PI-a;ray.position.set(1.59*Math.cos(a),-.83+.14*Math.cos(3*a),-1.59*Math.sin(a));ray.rotation.y=a;ray.rotation.z=.19*Math.cos(5*a);beam.rotation.y=a*2;station.position.set(1.06*Math.cos(a*.48),2.85,1.06*Math.sin(a*.48));station.rotation.y=-a*.64}
+ function setLOD(level){lod=level;fine.visible=lod<1;beam.visible=lod<2;ray.visible=lod<2}
+ function dispose(){group.removeFromParent();group.traverse(o=>{o.geometry?.dispose();o.material?.dispose()});group.clear()}
+ group.scale.setScalar(.92);update(0,0);return {group,update,setLOD,dispose}
+}
