@@ -1,0 +1,23 @@
+{
+ "note": "Fresh blind delegate_task judges (gpt-6.3-astra, no history), TARGET + A/B images, scope: rotunda wide r04(before) vs r05(after). Verdict transcripts: ~/.hermes/profiles/tek/cache/delegation/live/deleg_709a19f5/task-{0,1,2}.log",
+ "swapped_orders": 2,
+ "null_pair_result": "tie/tie",
+ "verdicts": [
+  {
+   "order": "A=before(r04),B=after(r05)",
+   "winner": "B",
+   "means": "after"
+  },
+  {
+   "order": "A=after,B=before",
+   "winner": "A",
+   "means": "after"
+  }
+ ],
+ "null_pair": {
+  "A": "after",
+  "B": "identical copy",
+  "verdict": "TIE"
+ },
+ "caveat": "Judges note both lack target's vaulted architecture and strong god-rays; booth not covered (held back)."
+}
