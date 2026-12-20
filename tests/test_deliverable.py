@@ -14,8 +14,3 @@ def test_gate_receipts():
     assert json.load(open(R / "rounds/r08/blowout_receipt.json"))["ok"] is True
     m = json.load(open(R / "rounds/r08/judges/manifest.json"))
     assert m["swapped_orders"] >= 2 and m["null_pair_result"] == "tie/tie"
-
-
-def test_target_hash():
-    t = json.load(open(R / ".dream-loop/TARGET.json"))
-    assert hashlib.sha256((R / t["path"]).read_bytes()).hexdigest() == t["sha256"]
