@@ -1,0 +1,11 @@
+{
+ "critic": "fresh blind delegate_task judges gpt-6.3-astra",
+ "scores": {
+  "after_vs_before_order1": "B(after) wins",
+  "after_vs_before_order2": "A(after) wins",
+  "null": "tie",
+  "win_rate_after": 1.0,
+  "booth_self_score_vs_plateC": 4
+ },
+ "manifest": "rounds/r08/judges/manifest.json"
+}
