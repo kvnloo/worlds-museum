@@ -1,0 +1,73 @@
+{
+  "schema": "ui-gate/v1",
+  "status": "PASS",
+  "timestamp": "2026-12-20T15:22:23.359Z",
+  "url": "https://kvnloo.github.io/worlds-museum/",
+  "sha": "4b1cbd464aa7d921c4e5a18bc5dd520184875bca",
+  "viewports": [
+    "desktop",
+    "mobile"
+  ],
+  "side_by_side_png": null,
+  "results": [
+    {
+      "viewport": "desktop",
+      "size": "1440x900",
+      "status": "PASS",
+      "screenshot": "/Users/kvn/workspace/sandbox/repos/worlds-museum/rounds/r09/ui/desktop.png",
+      "metrics": {
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "scrollWidth": 1440,
+        "primarySelector": "canvas,img",
+        "primaryRect": {
+          "left": 0,
+          "top": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "widthRatio": 1,
+        "heightRatio": 1,
+        "imgCount": 0,
+        "brokenImgs": [],
+        "imgSrcs": [],
+        "offscreenControls": [],
+        "htmlSampleLen": 2774,
+        "hasBodyText": true
+      },
+      "consoleErrorsCount": 1,
+      "visualDiff": null,
+      "violations": []
+    },
+    {
+      "viewport": "mobile",
+      "size": "390x844",
+      "status": "PASS",
+      "screenshot": "/Users/kvn/workspace/sandbox/repos/worlds-museum/rounds/r09/ui/mobile.png",
+      "metrics": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "scrollWidth": 390,
+        "primarySelector": "canvas,img",
+        "primaryRect": {
+          "left": 0,
+          "top": 0,
+          "width": 390,
+          "height": 844
+        },
+        "widthRatio": 1,
+        "heightRatio": 1,
+        "imgCount": 0,
+        "brokenImgs": [],
+        "imgSrcs": [],
+        "offscreenControls": [],
+        "htmlSampleLen": 2773,
+        "hasBodyText": true
+      },
+      "consoleErrorsCount": 0,
+      "visualDiff": null,
+      "violations": []
+    }
+  ],
+  "violations": []
+}

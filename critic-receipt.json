@@ -5,7 +5,10 @@
   "after_vs_before_order2": "A(after) wins",
   "null": "tie",
   "win_rate_after": 1.0,
-  "booth_self_score_vs_plateC": 4
+  "booth_self_score_vs_plateC": 4,
+  "null_pair_delta": 0.0,
+  "booth_score_out_of_10": 4,
+  "rotunda_score_out_of_10": 7
  },
  "manifest": "rounds/r08/judges/manifest.json"
 }
